@@ -1,0 +1,26 @@
+/* A widgetek saját világa: lapos szín, egy tinta, egy kiemelés. A méretek iOS-pontok. */
+.w { position: relative; overflow: hidden; border-radius: 26px; padding: 16px; display: flex; flex-direction: column; font: 500 15px/1.2 Inter, system-ui, sans-serif; letter-spacing: -.01em; text-align: left; user-select: none; -webkit-user-select: none; }
+.w-s { width: 162px; height: 162px; } .w-m { width: 342px; height: 162px; } .w-l { width: 342px; height: 370px; }
+.w button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-align: inherit; border-radius: 10px; }
+.w button:active { transform: scale(.96); }
+.w button:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
+.w .r { display: flex; align-items: center; gap: 8px; } .w .kozt { justify-content: space-between; } .w .also { margin-top: auto; } .w .no { flex: 1; min-width: 0; }
+.w .t13 { font-size: 13px; } .w .t17 { font-size: 17px; } .w .t20 { font-size: 20px; } .w .t28 { font-size: 28px; line-height: 1.05; letter-spacing: -.03em; } .w .t34 { font-size: 34px; line-height: 1; letter-spacing: -.035em; } .w .t48 { font-size: 50px; line-height: .95; letter-spacing: -.045em; }
+.w .f { font-weight: 700; } .w .hf { font-weight: 600; } .w .halk { opacity: .74; } .w .szam { font-variant-numeric: tabular-nums; } .w .egy { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.w .gomb { height: 36px; padding: 0 16px; border-radius: 18px; font-weight: 650; display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
+.w .kor { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; flex: none; }
+.w svg { flex: none; display: block; }
+.w .sor { display: flex; align-items: center; gap: 10px; min-height: 40px; width: 100%; }
+.w .negyzet { width: 22px; height: 22px; border-radius: 7px; border: 2px solid currentColor; display: grid; place-items: center; flex: none; }
+.w .sav { height: 10px; border-radius: 5px; overflow: hidden; } .w .sav i { display: block; height: 100%; border-radius: 5px; transform-origin: left; transition: width .35s cubic-bezier(.22,1,.36,1); }
+
+.viz-szint { position: absolute; inset: auto 0 0; transition: height .55s cubic-bezier(.22,1,.36,1); } .viz-szint svg { position: absolute; bottom: calc(100% - 1px); width: 100%; height: 12px; }
+.w .folott { position: relative; }
+.akna { display: grid; grid-template: repeat(8, 1fr) / repeat(8, 1fr); gap: 3px; height: 308px; } .akna button { border-radius: 7px; display: grid; place-items: center; font-weight: 750; font-size: 17px; }
+.advent { display: grid; grid-template-columns: repeat(6, 1fr); gap: 5px; } .advent i { height: 26px; border-radius: 7px; display: grid; place-items: center; font: 650 12px Inter, sans-serif; }
+.vihar { width: 14px; height: 14px; border-radius: 50%; background: #d93a00; }
+@media (prefers-reduced-motion: no-preference) { .vihar { animation: vihar 1.34s steps(1) 4; } @keyframes vihar { 50% { opacity: .25; } } .fordul { animation: fordul .28s cubic-bezier(.22,1,.36,1); } @keyframes fordul { from { transform: rotateX(70deg); } } }
+.oszlopok { display: flex; align-items: flex-end; gap: 5px; } .oszlopok i { flex: 1; border-radius: 4px 4px 0 0; }
+.w input { font: 500 15px Inter, sans-serif; color: inherit; border: 0; background: none; min-width: 0; flex: 1; height: 100%; outline: none; } .w input::placeholder { color: inherit; opacity: .7; }
+.w .mezo:focus-within { box-shadow: 0 0 0 2px currentColor; }
+.w .gorgo { scroll-snap-type: y proximity; overflow-y: auto; margin: 8px -8px 10px 0; padding-right: 8px; scrollbar-width: thin; scrollbar-color: currentColor transparent; }

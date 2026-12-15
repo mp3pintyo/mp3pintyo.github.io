@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.ideiglenes/
+__pycache__/
+# A belső teendőlista nem kerül a nyilvános repóba.
+backlog/

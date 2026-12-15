@@ -1,0 +1,16 @@
+@font-face { font-family: Geologica; src: url(./fonts/geo-latin.woff2) format('woff2'); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: Geologica; src: url(./fonts/geo-ext.woff2) format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+0150-0151, U+0170-0171, U+20AC; }
+@font-face { font-family: Inter; src: url(./fonts/inter-latin.woff2) format('woff2'); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: Inter; src: url(./fonts/inter-ext.woff2) format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+0150-0151, U+0170-0171; }
+
+/* A színek a tájból: tejes balatoni zöld, mély víz, nádsárga, bójapiros. */
+:root {
+  --to: #9ad6c6; --to-tinta: #06302c;
+  --alkony: #ffc6a0;
+  --mely: #0a3b40; --mely-tinta: #e9fbf5;
+  --nad: #f2cd55; --nad-tinta: #2d2200;
+  --boja: #ff4f2c;
+  --feher: #ffffff; --tinta: #0a2325;
+  --ej: #081a2c;
+  --betu: Geologica, 'Segoe UI', system-ui, sans-serif;
+}

@@ -1,0 +1,100 @@
+@font-face { font-family: Mona; src: url(betu/mona-sans-latin-ext-wdth-normal.woff2) format('woff2'); font-weight: 200 900; font-stretch: 75% 125%; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C0; }
+@font-face { font-family: Mona; src: url(betu/mona-sans-latin-wdth-normal.woff2) format('woff2'); font-weight: 200 900; font-stretch: 75% 125%; font-display: swap; unicode-range: U+0000-00FF, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212; }
+
+/* Színek és méretek egy helyen. A képek hangosak, ezért az alap halvány tojáskék; a piros csak azt jelöli, ami elindítható. */
+:root {
+  --alap: #d3e0e3; --tinta: #14211f; --halk: #43534f; --piros: #c8300f; --feher: #fff;
+  --szel: clamp(18px, 3.4vw, 56px); --ferde: 32px; --res: 5px;
+  color-scheme: light; view-transition-name: none;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--alap); color: var(--tinta); font: 400 17px/1.5 Mona, system-ui, sans-serif; }
+[hidden] { display: none !important; }
+h1, h2, p, ul { margin: 0; }
+h1, h2 { font-stretch: 118%; font-weight: 800; line-height: 1.04; text-wrap: balance; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--piros); outline-offset: 3px; }
+.rejtett { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+.fej, footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 28px; padding: 18px var(--szel); }
+.nev { font-weight: 800; font-stretch: 118%; font-size: 19px; text-decoration: none; }
+.link { font-weight: 600; text-underline-offset: 4px; text-decoration-thickness: 1px; padding-block: 8px; }
+.link:hover { text-decoration-thickness: 3px; }
+main { padding: 0 var(--szel); }
+
+.cim { display: grid; grid-template-columns: minmax(0, 1fr) minmax(240px, 380px); gap: 12px 48px; align-items: end; padding: clamp(12px, 2.5vw, 34px) 0 22px; }
+h1 { font-size: clamp(38px, 6.1vw, 96px); letter-spacing: -.02em; }
+.cim p { font-size: 18px; color: var(--halk); text-wrap: pretty; }
+
+.szuro { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 22px; padding-bottom: 20px; }
+.szuro > label { display: flex; align-items: center; gap: 10px; font-weight: 600; }
+.szuro input[type=search] { font: inherit; font-weight: 400; color: inherit; width: min(240px, 52vw); height: 42px; padding: 0 12px; border: 2px solid var(--tinta); border-radius: 4px; background: var(--feher); }
+.szuro fieldset { display: flex; flex-wrap: wrap; gap: 4px; border: 0; margin: 0; padding: 0; }
+.szuro fieldset label { position: relative; cursor: pointer; }
+.szuro fieldset input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+.szuro fieldset span { display: block; padding: 8px 14px; border-radius: 4px; font-weight: 600; }
+.szuro fieldset label:hover span { background: #bccdd1; }
+.szuro fieldset :checked + span { background: var(--tinta) !important; color: var(--feher); }
+.szuro fieldset :focus-visible + span { outline: 3px solid var(--piros); outline-offset: 2px; }
+output { color: var(--halk); }
+
+/* A sorok maguktól kitöltik a szélességet: ha egy kártya egyedül marad, teljes szélességű lesz, így sosem marad lyuk. */
+.lista { display: flex; flex-wrap: wrap; gap: 56px 32px; padding: 0; list-style: none; }
+.kartya { flex: 1 1 max(440px, 34%); min-width: 0; container-type: inline-size; view-transition-class: kartya; }
+.kartya.szeles, .kartya.elso { flex-basis: 100%; }
+
+/* Egy kártya képe: ferde sávok, elöl a videó, utána a hozzá tartozó oldalak. Amelyikre rámész, kinyílik. */
+.savok { display: flex; height: clamp(230px, 25vw, 420px); border-radius: 4px; overflow: hidden; }
+.elso .savok { height: clamp(260px, 35vw, 620px); }
+.sav { position: relative; flex: 1 1 0; min-width: 0; margin-left: calc(var(--res) - var(--ferde)); clip-path: polygon(var(--ferde) 0, 100% 0, calc(100% - var(--ferde)) 100%, 0 100%); transition: flex-grow .5s cubic-bezier(.2, .8, .2, 1); background: #070b0b; }
+.sav:not(.video) { flex-grow: 1.25; }
+.elso .sav:not(.video) { flex-grow: 1.6; }
+.sav:first-child { margin-left: 0; clip-path: polygon(0 0, 100% 0, calc(100% - var(--ferde)) 100%, 0 100%); }
+.sav:last-child { clip-path: polygon(var(--ferde) 0, 100% 0, 100% 100%, 0 100%); }
+.sav:only-child { clip-path: none; }
+.sav img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; }
+.sav span { position: absolute; left: 12px; bottom: 12px; display: flex; align-items: center; gap: 7px; padding: 6px 11px; border-radius: 3px; background: var(--piros); color: var(--feher); font-weight: 700; font-size: 15px; line-height: 1.2; white-space: nowrap; }
+.sav.video span { background: var(--tinta); }
+.sav svg { width: 11px; height: 11px; fill: currentColor; }
+@media (hover: hover) {
+  .savok:hover .sav { flex-grow: .42; }
+  .savok .sav:hover { flex-grow: 2; }
+}
+
+.szoveg { padding-top: 16px; display: grid; gap: 10px 48px; }
+.kartya h2 { font-size: clamp(23px, 2vw, 30px); }
+.elso h2 { font-size: clamp(27px, 3vw, 46px); }
+.adat { color: var(--halk); font-size: 15px; padding-top: 6px; }
+.szoveg div > p:first-child { max-width: 62ch; text-wrap: pretty; }
+.linkek { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; padding-top: 14px; }
+.gomb { display: inline-block; font: inherit; font-weight: 700; padding: 9px 16px; border: 0; border-radius: 4px; background: var(--piros); color: var(--feher); text-decoration: none; cursor: pointer; }
+.gomb:hover { background: #a82508; }
+.gombok { display: flex; flex-wrap: wrap; gap: 6px; }
+@container (min-width: 820px) { .szoveg { grid-template-columns: 1fr 1fr; } }
+.ures { padding: 40px 0; font-size: 20px; }
+footer { margin-top: 88px; background: var(--tinta); color: var(--feher); padding-block: 26px; }
+footer nav { display: flex; flex-wrap: wrap; gap: 0 24px; }
+footer :focus-visible { outline-color: var(--feher); }
+
+::view-transition { pointer-events: none; }
+::view-transition-group(.kartya) { animation-duration: .4s; animation-timing-function: cubic-bezier(.2, .8, .2, 1); }
+
+/* Telefonon a sávok egymás alá kerülnek, mert ujjal nem lehet föléjük vinni semmit. */
+@media (max-width: 620px) {
+  .cim { grid-template-columns: 1fr; }
+  .kartya { flex-basis: 100%; }
+  .savok, .elso .savok { flex-direction: column; height: auto; }
+  .sav { --ferde: 16px; flex: none; height: 46vw; margin: calc(var(--res) - var(--ferde)) 0 0 !important; clip-path: polygon(0 var(--ferde), 100% 0, 100% calc(100% - var(--ferde)), 0 100%) !important; }
+  .sav:first-child { margin: 0 !important; clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--ferde)), 0 100%) !important; }
+  .sav:last-child { clip-path: polygon(0 var(--ferde), 100% 0, 100% 100%, 0 100%) !important; }
+  .sav:only-child { clip-path: none !important; }
+  .szeles .sav { height: 38vw; }
+  .sav span { bottom: 20px; }
+  .sav:last-child span { bottom: 12px; }
+  .savok .sav { flex-grow: 0 !important; }
+  .eger { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sav { transition: none; }
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+}

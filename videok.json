@@ -1,0 +1,107 @@
+{
+  "cim": "https://mp3pintyo.github.io",
+  "csatorna": {
+    "nev": "Mp3Pintyo",
+    "alcim": "Pintér Zsolt – AI magyarul",
+    "youtube": "https://www.youtube.com/@pinterzsoltai",
+    "discord": "https://discord.gg/NBgUuVDURG",
+    "patreon": "https://www.patreon.com/mp3pintyo",
+    "github": "https://github.com/mp3pintyo",
+    "forras": "https://github.com/mp3pintyo/mp3pintyo.github.io"
+  },
+  "oldalak": [
+    {
+      "azonosito": "claude-widget",
+      "cim": "Claude widgetek: egy mondatból",
+      "leiras": "25 kipróbálható widgetötlet iPhone-ra és Androidra, a hozzájuk tartozó kéréssel együtt. Húzd végig a napot az égen, és minden órában más widget kerül a telefonra.",
+      "datum": "2026-12-15",
+      "fajta": "Bemutató",
+      "video": { "id": "DBVJ_DA2iSo", "hossz": "16:39", "fokusz": "25% 50%", "tagoknak": true },
+      "nezetek": [
+        { "nev": "Oldal", "kep": "claude-widget.jpg", "fokusz": "8px 30%" }
+      ],
+      "forras": "https://github.com/mp3pintyo/mp3pintyo.github.io/tree/main/forras/claude-widget"
+    },
+    {
+      "azonosito": "obscura",
+      "cim": "Obscura vagy Headless Shell?",
+      "leiras": "Három ablak nélküli böngésző mérése: indulás, memória, ötperces böngészés, képernyőképek. Az egyik villámgyorsan indul, hosszú távon mégis egy másik nyer.",
+      "datum": "2026-12-14",
+      "fajta": "Teszt",
+      "video": { "id": "eleUKFPT0CY", "hossz": "26:51", "fokusz": "0% 50%" },
+      "nezetek": [
+        { "nev": "Oldal", "url": "https://obscura.pintereste.hu/", "kep": "obscura.jpg", "fokusz": "10px 40%" }
+      ]
+    },
+    {
+      "azonosito": "hortobagy",
+      "cim": "Vihar a Hortobágyon",
+      "leiras": "Szekérrel járható be Csontváry 1903-as festménye. Gyűjtsd össze a fénycseppeket, és vidd őket a Kilenclyukú hídhoz.",
+      "datum": "2026-11-16",
+      "fajta": "Játék",
+      "video": { "id": "y147W_oLlDE", "hossz": "20:51", "fokusz": "8% 50%" },
+      "nezetek": [
+        { "nev": "Játék", "url": "https://mp3pintyo.github.io/LivingPainting/", "kep": "hortobagy.jpg" }
+      ],
+      "forras": "https://github.com/mp3pintyo/LivingPainting"
+    },
+    {
+      "azonosito": "huang-akta",
+      "cim": "A Huang-akta, három modelltől",
+      "leiras": "Ugyanaz az ügy és ugyanaz a 3D-motor, három különböző modell. Nézd meg, melyik hogyan építette fel a nyomozós oldalt. A tartalom a 2026. november 10-i állapotot mutatja.",
+      "datum": "2026-11-11",
+      "fajta": "Hír",
+      "video": { "id": "ww-sZM82_ow", "hossz": "25:59", "fokusz": "calc(100% - 26px) 50%" },
+      "nezetek": [
+        { "nev": "Claude Opus 5.5", "url": "https://mp3pintyo.github.io/helios-jh-opus55high/", "kep": "huang-opus.jpg", "fokusz": "20px 50%" },
+        { "nev": "Claude Fable 5.2", "url": "https://mp3pintyo.github.io/helios-jh-fable52med/", "kep": "huang-fable.jpg", "fokusz": "10px 50%" },
+        { "nev": "GPT-6 Astra", "url": "https://mp3pintyo.github.io/helios-jh-gpt6astrahigh/", "kep": "huang-astra.jpg", "fokusz": "96% 50%" }
+      ]
+    },
+    {
+      "azonosito": "megmaradas",
+      "cim": "Megmaradás",
+      "leiras": "Böngészős dungeon crawler több millió Gauss-splatból. Kard nincs: elnyeled a falakat és a szörnyeket, és az anyagukból építkezel.",
+      "datum": "2026-11-04",
+      "fajta": "Játék",
+      "video": { "id": "jIBHSXxMJNA", "hossz": "19:51", "fokusz": "62% 50%" },
+      "nezetek": [
+        { "nev": "Játék", "url": "https://3dgg.pintereste.hu/", "kep": "megmaradas.jpg", "fokusz": "0% 50%" }
+      ]
+    },
+    {
+      "azonosito": "idol",
+      "cim": "Idol: egy fotóból forgatható tárgy",
+      "leiras": "Egyetlen képből 3D-modell, saját gépen. Galéria, paraméterlabor és mérések egy RTX 3090-ről.",
+      "datum": "2026-11-04",
+      "fajta": "Bemutató",
+      "video": { "id": "GvF_65YE9FU", "hossz": "27:52", "fokusz": "88% 50%" },
+      "nezetek": [
+        { "nev": "Oldal", "url": "https://idol.pintereste.hu/", "kep": "idol.jpg", "fokusz": "10px 50%" }
+      ]
+    },
+    {
+      "azonosito": "nexus-defense",
+      "cim": "Nexus Defense, és a bot, aki jobban játszik",
+      "leiras": "Tower defense a böngészőben, meg egy bot, amely megtanult a legjobb játékosok szintjén védekezni. Előbb próbáld ki te, aztán nézd meg, neki hogyan sikerült.",
+      "datum": "2026-10-19",
+      "fajta": "Játék",
+      "video": { "id": "K9cnGkpwrXU", "hossz": "4:27", "fokusz": "20% 50%" },
+      "nezetek": [
+        { "nev": "Játék", "url": "https://nexusdefense.pintereste.hu/", "kep": "nexus.jpg" },
+        { "nev": "A bot története", "url": "https://nexusdefense.pintereste.hu/bot/", "kep": "nexus-bot.jpg", "fokusz": "22px 50%" }
+      ]
+    },
+    {
+      "azonosito": "helios",
+      "cim": "Helios: játékmotor-grafika a böngészőben",
+      "leiras": "Rustban írt grafikus motor, amely az Unreal Engine 5 alapötleteit hozza el WebGPU-ra. Ez rajzolja a Huang-akták hátterét is. Friss asztali Chrome, Edge vagy Firefox kell hozzá.",
+      "datum": "2026-11-09",
+      "fajta": "Bemutató",
+      "nezetek": [
+        { "nev": "Oldal", "url": "https://mp3pintyo.github.io/helios/", "kep": "helios.jpg", "fokusz": "50% 30%" }
+      ],
+      "forras": "https://github.com/mp3pintyo/helios"
+    }
+  ]
+}
