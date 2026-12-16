@@ -13,8 +13,9 @@ export const megosztas = ({ cim, leiras, url, kep }) => `<link rel="canonical" h
 <meta name="twitter:card" content="summary_large_image">`;
 
 function sav({ href, kep, fokusz, felirat, video, elso }) {
+  const telefonon = fokusz?.replace(/^\d+px(?= )/, '0').replace(/^calc\(100% - \d+px\)/, '100%');
   // A sávok csak a képpel megegyező, egérrel kényelmesebb utat adják; a billentyűzet és a képernyőolvasó a kártya alatti linkeket kapja.
-  return `<a class="sav${video ? ' video' : ''}" href="${E(href)}" tabindex="-1" aria-hidden="true"><img src="kepek/${E(kep)}" alt="" width="1280" height="720"${fokusz ? ` style="object-position:${E(fokusz)}"` : ''}${elso ? (video ? '' : ' fetchpriority="high"') : ' loading="lazy"'}><span>${video ? LEJATSZAS : ''}${E(felirat)}</span></a>`;
+  return `<a class="sav${video ? ' video' : ''}" href="${E(href)}" tabindex="-1" aria-hidden="true"><img src="kepek/${E(kep)}" alt="" width="1280" height="720"${fokusz ? ` style="--p:${E(fokusz)}${telefonon !== fokusz ? `;--t:${E(telefonon)}` : ''}"` : ''}${elso ? (video ? '' : ' fetchpriority="high"') : ' loading="lazy"'}><span>${video ? LEJATSZAS : ''}${E(felirat)}</span></a>`;
 }
 
 function kartya(o, i) {

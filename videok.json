@@ -16,7 +16,7 @@
       "leiras": "25 kipróbálható widgetötlet iPhone-ra és Androidra, a hozzájuk tartozó kéréssel együtt. Húzd végig a napot az égen, és minden órában más widget kerül a telefonra.",
       "datum": "2026-12-15",
       "fajta": "Bemutató",
-      "video": { "id": "DBVJ_DA2iSo", "hossz": "16:39", "fokusz": "25% 0%" },
+      "video": { "id": "DBVJ_DA2iSo", "hossz": "16:39", "fokusz": "45% 0%" },
       "nezetek": [
         { "nev": "Oldal", "kep": "claude-widget.jpg", "fokusz": "8px 30%" }
       ],
@@ -102,6 +102,18 @@
         { "nev": "Oldal", "url": "https://mp3pintyo.github.io/helios/", "kep": "helios.jpg", "fokusz": "50% 30%" }
       ],
       "forras": "https://github.com/mp3pintyo/helios"
+    },
+    {
+      "azonosito": "brickwish",
+      "cim": "BrickWish: kívánj, és építsd meg",
+      "leiras": "Négy magyar szóból építőkocka-terv, alkatrészlistával és lépésenkénti útmutatóval. Húzz ki pár kockát a modellből, és nézd meg, mi marad állva.",
+      "datum": "2026-12-16",
+      "fajta": "Bemutató",
+      "video": { "id": "Dp5L-pQ6tkA", "hossz": "15:46", "fokusz": "90% 0%" },
+      "nezetek": [
+        { "nev": "Oldal", "url": "https://mp3pintyo.github.io/BrickWish/", "kep": "brickwish.jpg", "fokusz": "0% 30%" }
+      ],
+      "forras": "https://github.com/mp3pintyo/BrickWish"
     }
   ]
 }
