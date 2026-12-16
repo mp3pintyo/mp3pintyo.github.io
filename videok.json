@@ -16,7 +16,7 @@
       "leiras": "25 kipróbálható widgetötlet iPhone-ra és Androidra, a hozzájuk tartozó kéréssel együtt. Húzd végig a napot az égen, és minden órában más widget kerül a telefonra.",
       "datum": "2026-12-15",
       "fajta": "Bemutató",
-      "video": { "id": "DBVJ_DA2iSo", "hossz": "16:39", "fokusz": "25% 50%", "tagoknak": true },
+      "video": { "id": "DBVJ_DA2iSo", "hossz": "16:39", "fokusz": "25% 0%" },
       "nezetek": [
         { "nev": "Oldal", "kep": "claude-widget.jpg", "fokusz": "8px 30%" }
       ],
